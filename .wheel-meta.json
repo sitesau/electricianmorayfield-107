@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1130,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-107",
+  "project": "electrician-morayfield-materials-compared-f28fd8de5bf67a91ac83d",
+  "parent_t1_ref": "electricianmorayfield-153",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrician morayfield materials compared",
+  "intended_url": "https://sites-e470-2.web.app/electrician-morayfield-materials-compared-f28fd8de5bf67a91ac83d/",
+  "tier": "T2",
+  "writeback_nonce": "416c2f4d2b936a82",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/electrician-morayfield-706c99ec9f9a10cf491160f72638716ef41a6954/",
+      "anchor": "this electrician morayfield guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
